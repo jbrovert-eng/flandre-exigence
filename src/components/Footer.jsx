@@ -1,12 +1,7 @@
 import React from 'react';
 import { Phone, Mail, MapPin, ShieldCheck, HeartHandshake } from 'lucide-react';
 
-export default function Footer({ setCurrentPage }) {
-  const handleNav = (page) => {
-    setCurrentPage(page);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
+export default function Footer() {
   return (
     <footer className="bg-primary-dark text-slate-200 pt-16 pb-12 mt-auto" role="contentinfo">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -34,27 +29,11 @@ export default function Footer({ setCurrentPage }) {
             <div className="text-white font-bold text-lg mb-4 relative pb-2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-8 after:h-0.5 after:bg-accent">
               Services Dédiés
             </div>
-            <ul className="space-y-2.5 text-sm">
-              <li>
-                <button onClick={() => handleNav('particuliers')} className="hover:text-accent transition-colors text-left">
-                  Particuliers &amp; Maintien à domicile
-                </button>
-              </li>
-              <li>
-                <button onClick={() => handleNav('particuliers')} className="hover:text-accent transition-colors text-left">
-                  Accompagnement après un décès
-                </button>
-              </li>
-              <li>
-                <button onClick={() => handleNav('professionnels')} className="hover:text-accent transition-colors text-left">
-                  Artisans &amp; Professions Libérales
-                </button>
-              </li>
-              <li>
-                <button onClick={() => handleNav('collectivites')} className="hover:text-accent transition-colors text-left">
-                  Permanences en Mairie &amp; CCAS
-                </button>
-              </li>
+            <ul className="space-y-2.5 text-sm text-slate-400">
+              <li className="select-none">Particuliers &amp; Maintien à domicile</li>
+              <li className="select-none">Accompagnement après un décès</li>
+              <li className="select-none">Artisans &amp; Professions Libérales</li>
+              <li className="select-none">Permanences en Mairie &amp; CCAS</li>
             </ul>
           </div>
 
@@ -63,27 +42,11 @@ export default function Footer({ setCurrentPage }) {
             <div className="text-white font-bold text-lg mb-4 relative pb-2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-8 after:h-0.5 after:bg-accent">
               Flandre Exigence
             </div>
-            <ul className="space-y-2.5 text-sm">
-              <li>
-                <button onClick={() => handleNav('qui-suis-je')} className="hover:text-accent transition-colors text-left">
-                  Mon parcours (27 ans d'expérience)
-                </button>
-              </li>
-              <li>
-                <button onClick={() => handleNav('qui-suis-je')} className="hover:text-accent transition-colors text-left">
-                  Nos valeurs : Écoute &amp; Confidentialité
-                </button>
-              </li>
-              <li>
-                <button onClick={() => handleNav('contact')} className="hover:text-accent transition-colors text-left">
-                  Demande de devis gratuit
-                </button>
-              </li>
-              <li>
-                <button onClick={() => handleNav('particuliers')} className="hover:text-accent transition-colors text-left">
-                  Avantage fiscal 50% de crédit d'impôt
-                </button>
-              </li>
+            <ul className="space-y-2.5 text-sm text-slate-400">
+              <li className="select-none">Mon parcours (27 ans d'expérience)</li>
+              <li className="select-none">Nos valeurs : Écoute &amp; Confidentialité</li>
+              <li className="select-none">Devis 100% gratuit et sans engagement</li>
+              <li className="select-none">Avantage fiscal 50% de crédit d'impôt</li>
             </ul>
           </div>
 

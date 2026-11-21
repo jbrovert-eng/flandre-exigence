@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Calculator, Sparkles } from 'lucide-react';
 
-export default function TaxSimulator({ onOpenDevis }) {
+export default function TaxSimulator() {
   const [hours, setHours] = useState(4);
   const hourlyRate = 38; // Taux indicatif de référence
 
@@ -29,7 +29,7 @@ export default function TaxSimulator({ onOpenDevis }) {
     <div className="bg-gradient-to-br from-cream-50 via-white to-amber-50/40 border-2 border-accent rounded-3xl p-6 sm:p-8 md:p-10 shadow-lg">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         
-        {/* Explication & Slider synchronisé */}
+        {/* Explication & Slider interactif */}
         <div className="lg:col-span-7 space-y-4">
           <div className="inline-flex items-center gap-2 bg-accent/20 text-primary-dark font-extrabold text-xs uppercase tracking-wider px-3 py-1 rounded-full">
             <Sparkles className="w-3.5 h-3.5 text-accent-dark" />
@@ -53,7 +53,7 @@ export default function TaxSimulator({ onOpenDevis }) {
               </span>
             </div>
 
-            {/* Slider de sélection */}
+            {/* Slider de sélection dynamique */}
             <div className="relative pt-2 pb-1">
               <input
                 type="range"
@@ -92,7 +92,7 @@ export default function TaxSimulator({ onOpenDevis }) {
               </div>
             </div>
 
-            {/* Raccourcis d'heures cliquables pour une sélection directe sans friction */}
+            {/* Raccourcis d'heures cliquables pour une sélection directe */}
             <div className="flex flex-wrap items-center gap-2 pt-1 border-t border-cream-200/80">
               <span className="text-xs text-slate-400 font-semibold mr-1">Exemples fréquents :</span>
               {[
@@ -147,10 +147,12 @@ export default function TaxSimulator({ onOpenDevis }) {
             Attestation fiscale délivrée chaque année pour votre déclaration d'impôts.
           </p>
 
+          {/* Bouton de devis désactivé pour la démo */}
           <button
             type="button"
-            onClick={() => onOpenDevis('particulier')}
-            className="w-full inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-hover text-primary-dark font-extrabold py-3 px-6 rounded-full shadow-md transition-transform hover:-translate-y-0.5 text-sm"
+            disabled
+            className="w-full inline-flex items-center justify-center gap-2 bg-accent/50 text-primary-dark/60 font-extrabold py-3 px-6 rounded-full shadow-xs cursor-not-allowed text-sm"
+            title="Accès au devis désactivé pour la démo"
           >
             <Calculator className="w-4 h-4" />
             Demander un devis personnalisé

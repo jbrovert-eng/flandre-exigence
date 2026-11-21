@@ -17,12 +17,7 @@ import {
 import TaxSimulator from '../components/TaxSimulator';
 import FaqAccordion from '../components/FaqAccordion';
 
-export default function Home({ setCurrentPage, onOpenDevis }) {
-  const handleNav = (page) => {
-    setCurrentPage(page);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
+export default function Home() {
   return (
     <div className="space-y-16 sm:space-y-24">
       
@@ -65,12 +60,14 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
                   <ArrowRight className="w-5 h-5" />
                 </button>
 
+                {/* Bouton contact désactivé pour la démo */}
                 <button
                   type="button"
-                  onClick={() => onOpenDevis()}
-                  className="inline-flex items-center gap-2 bg-primary hover:bg-primary-light text-white font-extrabold px-6 py-3.5 rounded-full shadow-md hover:-translate-y-0.5 transition-all text-base"
+                  disabled
+                  className="inline-flex items-center gap-2 bg-primary/50 text-white/60 font-extrabold px-6 py-3.5 rounded-full shadow-xs cursor-not-allowed text-base"
+                  title="Accès désactivé pour la démo"
                 >
-                  <FileText className="w-5 h-5 text-accent" />
+                  <FileText className="w-5 h-5 text-accent/60" />
                   <span>Me contacter / Devis</span>
                 </button>
               </div>
@@ -98,7 +95,7 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
               <div className="relative max-w-sm sm:max-w-md w-full">
                 
                 {/* Badge Services à la personne 50% flottant */}
-                <div className="absolute -top-6 -right-4 sm:-right-6 z-20 w-24 h-24 sm:w-28 sm:h-28 bg-white rounded-full p-2 shadow-xl border border-cream-300 animate-in zoom-in hover:scale-105 transition-transform" title="50% de crédit d'impôt Services à la personne">
+                <div className="absolute -top-6 -right-4 sm:-right-6 z-20 w-24 h-24 sm:w-28 sm:h-28 bg-white rounded-full p-2 shadow-xl border border-cream-300" title="50% de crédit d'impôt Services à la personne">
                   <img
                     src="/assets/images/badge-services-personne.png"
                     alt="Badge officiel Services à la personne 50% réduction ou crédit d'impôt"
@@ -199,18 +196,18 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
             Sélectionnez votre situation
           </h2>
           <p className="text-slate-600 text-base sm:text-lg mt-2">
-            Chaque accompagnement est unique. Cliquez sur votre profil pour découvrir l'offre qui vous correspond.
+            Chaque accompagnement est unique. Découvrez les prestations adaptées à chaque profil.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           
           {/* Carte 1 : Particulier */}
-          <div className="bg-white rounded-3xl p-6 sm:p-8 border-2 border-cream-300 hover:border-accent shadow-lg hover:shadow-2xl transition-all flex flex-col relative group">
+          <div className="bg-white rounded-3xl p-6 sm:p-8 border-2 border-cream-300 hover:border-accent shadow-lg transition-all flex flex-col relative group">
             <span className="absolute top-5 right-5 text-xs font-black bg-accent/20 text-accent-dark px-2.5 py-1 rounded-full">
               -50% d'impôt
             </span>
-            <div className="w-14 h-14 rounded-2xl bg-cream-200 text-primary flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+            <div className="w-14 h-14 rounded-2xl bg-cream-200 text-primary flex items-center justify-center mb-6">
               <HomeIcon className="w-7 h-7 text-primary" />
             </div>
             <h3 className="text-2xl font-black text-primary mb-2">
@@ -238,20 +235,21 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
               </li>
             </ul>
             <button
-              onClick={() => handleNav('particuliers')}
-              className="w-full inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-hover text-primary-dark font-extrabold py-3.5 px-4 rounded-full shadow-md transition-all text-sm"
+              disabled
+              className="w-full inline-flex items-center justify-center gap-2 bg-accent/50 text-primary-dark/60 font-extrabold py-3.5 px-4 rounded-full shadow-xs cursor-not-allowed text-sm"
+              title="Page détaillée désactivée pour la démo"
             >
-              <span>Découvrir l'offre Particuliers</span>
+              <span>Accompagnement Particuliers</span>
               <ArrowRight className="w-4 h-4" />
             </button>
           </div>
 
           {/* Carte 2 : Professionnel */}
-          <div className="bg-white rounded-3xl p-6 sm:p-8 border-2 border-cream-300 hover:border-primary shadow-lg hover:shadow-2xl transition-all flex flex-col relative group">
+          <div className="bg-white rounded-3xl p-6 sm:p-8 border-2 border-cream-300 hover:border-primary shadow-lg transition-all flex flex-col relative group">
             <span className="absolute top-5 right-5 text-xs font-black bg-primary/10 text-primary px-2.5 py-1 rounded-full">
               0€ de charge
             </span>
-            <div className="w-14 h-14 rounded-2xl bg-cream-200 text-primary flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+            <div className="w-14 h-14 rounded-2xl bg-cream-200 text-primary flex items-center justify-center mb-6">
               <Briefcase className="w-7 h-7 text-primary" />
             </div>
             <h3 className="text-2xl font-black text-primary mb-2">
@@ -279,20 +277,21 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
               </li>
             </ul>
             <button
-              onClick={() => handleNav('professionnels')}
-              className="w-full inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-light text-white font-extrabold py-3.5 px-4 rounded-full shadow-md transition-all text-sm"
+              disabled
+              className="w-full inline-flex items-center justify-center gap-2 bg-primary/50 text-white/60 font-extrabold py-3.5 px-4 rounded-full shadow-xs cursor-not-allowed text-sm"
+              title="Page détaillée désactivée pour la démo"
             >
-              <span>Découvrir l'offre Professionnels</span>
-              <ArrowRight className="w-4 h-4 text-accent" />
+              <span>Solutions Professionnels</span>
+              <ArrowRight className="w-4 h-4 text-accent/60" />
             </button>
           </div>
 
           {/* Carte 3 : Collectivité / Mairie */}
-          <div className="bg-white rounded-3xl p-6 sm:p-8 border-2 border-sage-border hover:border-sage-dark shadow-lg hover:shadow-2xl transition-all flex flex-col relative group">
+          <div className="bg-white rounded-3xl p-6 sm:p-8 border-2 border-sage-border hover:border-sage-dark shadow-lg transition-all flex flex-col relative group">
             <span className="absolute top-5 right-5 text-xs font-black bg-sage/20 text-sage-dark px-2.5 py-1 rounded-full">
               Service public
             </span>
-            <div className="w-14 h-14 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+            <div className="w-14 h-14 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center mb-6">
               <Building2 className="w-7 h-7 text-sage-dark" />
             </div>
             <h3 className="text-2xl font-black text-primary mb-2">
@@ -320,20 +319,21 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
               </li>
             </ul>
             <button
-              onClick={() => handleNav('collectivites')}
-              className="w-full inline-flex items-center justify-center gap-2 bg-sage-dark hover:bg-slate-800 text-white font-extrabold py-3.5 px-4 rounded-full shadow-md transition-all text-sm"
+              disabled
+              className="w-full inline-flex items-center justify-center gap-2 bg-sage-dark/50 text-white/60 font-extrabold py-3.5 px-4 rounded-full shadow-xs cursor-not-allowed text-sm"
+              title="Page détaillée désactivée pour la démo"
             >
-              <span>Découvrir l'offre Communes</span>
-              <ArrowRight className="w-4 h-4 text-accent" />
+              <span>Dispositif Communes</span>
+              <ArrowRight className="w-4 h-4 text-accent/60" />
             </button>
           </div>
 
         </div>
       </section>
 
-      {/* 4. SIMULATEUR FISCAL 50% */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <TaxSimulator onOpenDevis={onOpenDevis} />
+      {/* 4. SIMULATEUR / COMPARATEUR FISCAL 50% (Le cœur interactif de la démo) */}
+      <section id="comparateur" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <TaxSimulator />
       </section>
 
       {/* 5. APERÇU "QUI SUIS-JE ?" */}
@@ -388,8 +388,9 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
 
               <div className="pt-4 flex flex-wrap gap-4">
                 <button
-                  onClick={() => handleNav('qui-suis-je')}
-                  className="bg-primary hover:bg-primary-light text-white font-bold px-6 py-3 rounded-full text-sm transition-all"
+                  disabled
+                  className="bg-primary/50 text-white/60 font-bold px-6 py-3 rounded-full text-sm cursor-not-allowed"
+                  title="Page détaillée désactivée pour la démo"
                 >
                   Découvrir mon parcours complet
                 </button>
