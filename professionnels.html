@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secrétariat &amp; Gestion Administrative Professionnels | Flandre Exigence</title>
+  <meta name="description" content="Assistance administrative pour artisans, indépendants, professions libérales en Flandre. Zéro charge salariale, facturation au temps passé, flexibilité totale.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+
+  <!-- Barre supérieure -->
+  <aside class="top-bar" aria-label="Informations d'accès">
+    <div class="container">
+      <div class="top-bar-left">
+        <span class="top-bar-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+          Secteur B2B : Flandre Intérieure, Côte d'Opale &amp; Télétravail
+        </span>
+        <span class="top-bar-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          Missions régulières ou ponctuelles sans embauche
+        </span>
+      </div>
+
+      <div class="accessibility-tools" role="group" aria-label="Taille du texte et contraste">
+        <span class="accessibility-label">Taille texte :</span>
+        <button type="button" class="a11y-btn a11y-zoom-btn active" data-zoom="normal">A</button>
+        <button type="button" class="a11y-btn a11y-zoom-btn" data-zoom="large">A+</button>
+        <button type="button" class="a11y-btn a11y-zoom-btn" data-zoom="xlarge">A++</button>
+        <button type="button" class="a11y-btn" id="toggle-contrast-btn">Contraste</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- En-tête -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="site-brand">
+        <div class="logo-badge">
+          <span class="logo-title">Flandre Exigence</span>
+          <span class="logo-tagline">Une relation de confiance</span>
+        </div>
+        <div class="brand-director">
+          <span class="brand-director-name">Émilie Blondel-Monborne</span>
+          <span class="brand-director-sub">27 ans d'expérience juridique</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Accueil</a></li>
+          <li><a href="particuliers.html" class="nav-link">Particuliers <span class="nav-badge-pill">-50% Impôt</span></a></li>
+          <li><a href="professionnels.html" class="nav-link active">Professionnels</a></li>
+          <li><a href="collectivites.html" class="nav-link">Communes &amp; Mairies</a></li>
+          <li><a href="qui-suis-je.html" class="nav-link">Qui suis-je</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0688355622" class="btn-phone-header">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          06 88 35 56 22
+        </a>
+        <button type="button" class="btn btn-primary btn-open-modal" data-profile="professionnel">Devis pro</button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="Ouvrir le menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+
+    <!-- Hero B2B -->
+    <section class="hero-section">
+      <div class="container text-center" style="max-width: 900px; margin: 0 auto;">
+        <span class="section-tag">Solutions pour les Entreprises</span>
+        <h1 style="margin-top: 0.5rem; margin-bottom: 1rem;">
+          Libérez-vous du volet administratif : gagnez en temps et en rentabilité
+        </h1>
+        <p class="lead">
+          Artisans, indépendants, professions libérales, chefs de TPE : consacrez-vous pleinement à votre cœur de métier et à vos clients. Flandre Exigence prend le relais sur votre gestion administrative en toute flexibilité.
+        </p>
+        <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; margin-top:2rem;">
+          <a href="#besoins" class="btn btn-primary">Vos besoins couverts</a>
+          <a href="#avantages" class="btn btn-secondary">Avantages &amp; Rentabilité</a>
+          <a href="contact.html" class="btn btn-outline">Demander un devis pro</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Besoins Couverts -->
+    <section class="page-section" id="besoins">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Une réponse concrète à vos enjeux</span>
+          <h2>Quand faire appel à Flandre Exigence ?</h2>
+          <p class="lead">Missions régulières ou ponctuelles : vous adaptez l'intervention selon votre rythme d'activité.</p>
+        </div>
+
+        <div class="b2b-needs-grid">
+          <!-- Carte Besoin 1 -->
+          <div class="b2b-need-card">
+            <div class="b2b-need-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Manque de temps</h3>
+            <p>
+              Vos journées sont trop courtes ? Les soirées et week-ends passés sur la facturation, les devis, le classement et les relances empiètent sur votre vie personnelle ?
+            </p>
+            <div style="font-weight:700; color:var(--color-primary); font-size:var(--text-sm);">
+              ✔ Déléguez quelques heures par semaine et retrouvez votre sérénité.
+            </div>
+          </div>
+
+          <!-- Carte Besoin 2 -->
+          <div class="b2b-need-card">
+            <div class="b2b-need-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><line x1="18" y1="8" x2="23" y2="13"/><line x1="23" y1="8" x2="18" y2="13"/></svg>
+            </div>
+            <h3>Absence d'un salarié</h3>
+            <p>
+              Votre secrétaire ou assistante est en arrêt maladie, congé maternité ou formation ? Vous devez parer à l'urgence sans lourdeur administrative.
+            </p>
+            <div style="font-weight:700; color:var(--color-primary); font-size:var(--text-sm);">
+              ✔ Remplacement opérationnel immédiat, sans préavis ni contrat d'intérim coûteux.
+            </div>
+          </div>
+
+          <!-- Carte Besoin 3 -->
+          <div class="b2b-need-card">
+            <div class="b2b-need-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+            </div>
+            <h3>Surcroît d'activité</h3>
+            <p>
+              Un afflux de commandes, une clôture comptable, un audit ou une phase de développement nécessitent un renfort administratif ponctuel.
+            </p>
+            <div style="font-weight:700; color:var(--color-primary); font-size:var(--text-sm);">
+              ✔ Absorption des pics sans aucun engagement salarial sur le long terme.
+            </div>
+          </div>
+        </div>
+
+        <!-- Prestations détaillées B2B -->
+        <div style="background:#FFFFFF; border-radius:var(--radius-xl); padding:2.5rem; border:1px solid var(--color-border); box-shadow:var(--shadow-sm);">
+          <div class="services-grid-2" style="align-items:center;">
+            <div>
+              <span class="section-tag">Rigueur de 27 ans de cabinet</span>
+              <h3>Exemples de missions déléguées</h3>
+              <p>
+                Grâce à mon expérience juridique, chaque tâche est traitée avec le souci du détail, la maîtrise de l'orthographe et le strict respect des délais :
+              </p>
+              <ul class="service-list-checked">
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div>Rédaction et mise en page de courriers, synthèses et comptes-rendus professionnels.</div>
+                </li>
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div>Émission des devis et factures, suivi des règlements et relances clients bienveillantes.</div>
+                </li>
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div>Préparation des pièces pour l'expert-comptable (classement rigoureux, rapprochements).</div>
+                </li>
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div>Classement et archivage physique ou numérique de vos dossiers d'entreprise.</div>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <img src="assets/images/bureau-accompagnement.jpg" alt="Espace de travail bureautique professionnel" style="border-radius:var(--radius-lg); box-shadow:var(--shadow-md);">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Tableau Comparatif & Avantages Clés -->
+    <section class="page-section section-alt" id="avantages">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Efficacité = Rentabilité</span>
+          <h2>Pourquoi choisir une assistante externe plutôt qu'un salarié ?</h2>
+          <p class="lead">Comparez la formule Flandre Exigence aux solutions classiques d'embauche ou d'intérim.</p>
+        </div>
+
+        <div class="comparison-table-wrapper">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th style="width:34%;">Critères</th>
+                <th style="width:33%;">Salarié en direct / Intérim</th>
+                <th class="col-highlight" style="width:33%;">Flandre Exigence</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Charges sociales</strong></td>
+                <td>40% à 50% de charges patronales supplémentaires</td>
+                <td class="col-highlight"><strong>0 € de charge salariale</strong> (prestation sur facture)</td>
+              </tr>
+              <tr>
+                <td><strong>Facturation</strong></td>
+                <td>Heures payées même en période creuse</td>
+                <td class="col-highlight"><strong>Facturation au temps réel passé</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Contraintes légales</strong></td>
+                <td>Contrat de travail, médecine du travail, mutuelle, congés payés, fin de contrat complexe</td>
+                <td class="col-highlight"><strong>Zéro contrainte juridique</strong>, convention de prestation simple</td>
+              </tr>
+              <tr>
+                <td><strong>Flexibilité du volume</strong></td>
+                <td>Rigide (CDD/CDI avec volume fixe)</td>
+                <td class="col-highlight"><strong>100% modulable</strong> selon votre charge réelle (2h, 10h, ponctuel)</td>
+              </tr>
+              <tr>
+                <td><strong>Déductibilité fiscale</strong></td>
+                <td>Charges de personnel soumises aux plafonds</td>
+                <td class="col-highlight"><strong>100% déductible</strong> en charge d'exploitation directe</td>
+              </tr>
+              <tr>
+                <td><strong>Niveau d'expertise</strong></td>
+                <td>Nécessite souvent une formation préalable</td>
+                <td class="col-highlight"><strong>27 ans de pratique juridique</strong> immédiatement opérationnelle</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Appel à l'action pro -->
+        <div style="text-align:center; margin-top:3.5rem;">
+          <h3 style="margin-bottom:1rem;">Prêt(e) à optimiser votre temps de travail ?</h3>
+          <p class="lead" style="margin-bottom:2rem;">Échangeons par téléphone ou rencontrons-nous dans vos locaux en Flandre.</p>
+          <div style="display:flex; justify-content:center; gap:1.25rem; flex-wrap:wrap;">
+            <a href="tel:0688355622" class="btn btn-secondary btn-lg">
+              📞 Appeler le 06 88 35 56 22
+            </a>
+            <a href="contact.html" class="btn btn-primary btn-lg">
+              Demander un devis professionnel gratuit
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-title">FLANDRE EXIGENCE</div>
+          <div class="footer-brand-tagline">Une relation de confiance</div>
+          <p class="footer-text">
+            Assistance administrative et secrétariat externe pour professionnels. Rigueur juridique et efficacité au service de votre rentabilité.
+          </p>
+        </div>
+        <div class="footer-col">
+          <div class="footer-heading">Services Pro</div>
+          <ul class="footer-links">
+            <li><a href="#besoins">Manque de temps</a></li>
+            <li><a href="#besoins">Remplacement salarié</a></li>
+            <li><a href="#besoins">Surcroît d'activité</a></li>
+            <li><a href="#avantages">Tableau comparatif</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-heading">Navigation</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="particuliers.html">Offre Particuliers</a></li>
+            <li><a href="collectivites.html">Offre Mairies</a></li>
+            <li><a href="qui-suis-je.html">Émilie Blondel-Monborne</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-heading">Contact</div>
+          <ul class="footer-links">
+            <li>Tél : <a href="tel:0688355622">06 88 35 56 22</a></li>
+            <li>Email : <a href="mailto:contact@flandre-exigence.fr">contact@flandre-exigence.fr</a></li>
+            <li>Devis gratuit sous 24h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Flandre Exigence &bull; Dirigée par Émilie Blondel-Monborne</div>
+        <div>Missions ponctuelles ou régulières pour professionnels en Flandre.</div>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="mobile-call-bar">
+    <div class="mobile-call-bar-inner">
+      <a href="tel:0688355622" class="mobile-call-btn">Appeler (06 88 35 56 22)</a>
+      <a href="contact.html" class="mobile-devis-btn">Devis pro gratuit</a>
+    </div>
+  </aside>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

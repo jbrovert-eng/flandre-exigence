@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Devis Gratuit | Flandre Exigence</title>
+  <meta name="description" content="Contactez Émilie Blondel-Monborne au 06 88 35 56 22 ou par email. Devis gratuit sans engagement pour particuliers, professionnels et mairies en Flandre.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+
+  <!-- Barre supérieure -->
+  <aside class="top-bar" aria-label="Informations d'accès">
+    <div class="container">
+      <div class="top-bar-left">
+        <span class="top-bar-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+          Secteur : Flandre Intérieure, Maritime &amp; à distance
+        </span>
+        <span class="top-bar-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Réponse rapide sous 24h &bull; Devis 100% gratuit
+        </span>
+      </div>
+
+      <div class="accessibility-tools" role="group" aria-label="Taille du texte et contraste">
+        <span class="accessibility-label">Taille texte :</span>
+        <button type="button" class="a11y-btn a11y-zoom-btn active" data-zoom="normal">A</button>
+        <button type="button" class="a11y-btn a11y-zoom-btn" data-zoom="large">A+</button>
+        <button type="button" class="a11y-btn a11y-zoom-btn" data-zoom="xlarge">A++</button>
+        <button type="button" class="a11y-btn" id="toggle-contrast-btn">Contraste</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- En-tête -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="site-brand">
+        <div class="logo-badge">
+          <span class="logo-title">Flandre Exigence</span>
+          <span class="logo-tagline">Une relation de confiance</span>
+        </div>
+        <div class="brand-director">
+          <span class="brand-director-name">Émilie Blondel-Monborne</span>
+          <span class="brand-director-sub">27 ans d'expérience juridique</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Accueil</a></li>
+          <li><a href="particuliers.html" class="nav-link">Particuliers <span class="nav-badge-pill">-50% Impôt</span></a></li>
+          <li><a href="professionnels.html" class="nav-link">Professionnels</a></li>
+          <li><a href="collectivites.html" class="nav-link">Communes &amp; Mairies</a></li>
+          <li><a href="qui-suis-je.html" class="nav-link">Qui suis-je</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0688355622" class="btn-phone-header">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          06 88 35 56 22
+        </a>
+        <button type="button" class="btn btn-primary btn-open-modal" data-profile="particulier">Devis gratuit</button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="Ouvrir le menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+
+    <!-- En-tête -->
+    <section class="hero-section" style="padding: 3rem 0;">
+      <div class="container text-center" style="max-width: 860px; margin: 0 auto;">
+        <span class="section-tag">Une question ? Un devis ?</span>
+        <h1 style="margin-top: 0.5rem; margin-bottom: 1rem;">
+          Je suis à votre disposition pour vous écouter et vous renseigner
+        </h1>
+        <p class="lead">
+          Chaque situation est unique. Que vous ayez besoin d'un renseignement ponctuel ou d'un accompagnement durable, je vous réponds avec plaisir sous 24 heures ouvrées.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section Formulaire & Coordonnées -->
+    <section class="page-section">
+      <div class="container">
+        <div class="contact-grid">
+          
+          <!-- Encadré coordonnées directes -->
+          <div class="contact-info-panel">
+            <h3>Coordonnées directes</h3>
+            <p>
+              Préférez-vous échanger de vive voix ? Appelez-moi directement, je réponds personnellement à vos questions.
+            </p>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Téléphone direct</div>
+                <div class="contact-item-value"><a href="tel:0688355622">06 88 35 56 22</a></div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Adresse courriel</div>
+                <div class="contact-item-value"><a href="mailto:contact@flandre-exigence.fr">contact@flandre-exigence.fr</a></div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Direction</div>
+                <div class="contact-item-value">Émilie BLONDEL-MONBORNE</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Disponibilité</div>
+                <div class="contact-item-value" style="font-size:1.05rem;">Du lundi au vendredi de 8h30 à 18h30</div>
+              </div>
+            </div>
+
+            <div style="margin-top:2.5rem; background:rgba(255,255,255,0.08); padding:1.5rem; border-radius:var(--radius-lg);">
+              <h4 style="color:var(--color-accent); font-size:1.15rem; margin-bottom:0.5rem;">Devis gratuit sans engagement</h4>
+              <p style="font-size:var(--text-sm); line-height:1.5; margin:0; color:#E2E8F0;">
+                Je me déplace gratuitement pour un premier rendez-vous de cadrage à votre domicile ou dans votre structure.
+              </p>
+            </div>
+          </div>
+
+          <!-- Formulaire de contact -->
+          <div class="contact-form-panel">
+            <h3 style="margin-bottom:0.5rem;">Formulaire de contact &amp; Devis</h3>
+            <p style="font-size:var(--text-sm); color:var(--color-text-muted); margin-bottom:1.5rem;">
+              Remplissez ce formulaire et je vous recontacte rapidement.
+            </p>
+
+            <div id="contact-form-alert" class="form-alert" role="alert" aria-live="polite"></div>
+
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label class="form-label">Sélectionnez votre profil : <span class="required">*</span></label>
+                <div class="profile-radio-group">
+                  <div class="profile-radio-option">
+                    <input type="radio" id="f-particulier" name="profil" value="Particulier" checked>
+                    <label for="f-particulier" class="profile-radio-label">Particulier (-50%)</label>
+                  </div>
+                  <div class="profile-radio-option">
+                    <input type="radio" id="f-pro" name="profil" value="Professionnel">
+                    <label for="f-pro" class="profile-radio-label">Professionnel</label>
+                  </div>
+                  <div class="profile-radio-option">
+                    <input type="radio" id="f-mairie" name="profil" value="Commune / Mairie">
+                    <label for="f-mairie" class="profile-radio-label">Commune / Mairie</label>
+                  </div>
+                </div>
+              </div>
+
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+                <div class="form-group">
+                  <label for="form-nom" class="form-label">Nom et Prénom <span class="required">*</span></label>
+                  <input type="text" id="form-nom" name="nom" class="form-control" placeholder="M./Mme..." required>
+                </div>
+                <div class="form-group">
+                  <label for="form-tel" class="form-label">Téléphone <span class="required">*</span></label>
+                  <input type="tel" id="form-tel" name="telephone" class="form-control" placeholder="06 .. .. .. .." required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-email" class="form-label">Adresse courriel <span class="required">*</span></label>
+                <input type="email" id="form-email" name="email" class="form-control" placeholder="nom@exemple.fr" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-commune" class="form-label">Commune de résidence</label>
+                <input type="text" id="form-commune" name="commune" class="form-control" placeholder="Ex: Bailleul, Hazebrouck, Cassel...">
+              </div>
+
+              <div class="form-group">
+                <label for="form-message" class="form-label">Précisez vos besoins <span class="required">*</span></label>
+                <textarea id="form-message" name="message" class="form-control" rows="5" placeholder="Expliquez brièvement votre situation (aide aux impôts, succession, classement d'entreprise, permanence municipale...)" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">
+                Envoyer ma demande &bull; Devis gratuit
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-title">FLANDRE EXIGENCE</div>
+          <div class="footer-brand-tagline">Une relation de confiance</div>
+          <p class="footer-text">
+            Assistance administrative humaine et rigoureuse. Émilie Blondel-Monborne, 27 ans d'expérience juridique.
+          </p>
+        </div>
+        <div class="footer-col">
+          <div class="footer-heading">Services</div>
+          <ul class="footer-links">
+            <li><a href="particuliers.html">Particuliers (-50% Impôt)</a></li>
+            <li><a href="professionnels.html">Professionnels &amp; Artisans</a></li>
+            <li><a href="collectivites.html">Permanences Mairies</a></li>
+            <li><a href="qui-suis-je.html">Émilie Blondel-Monborne</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-heading">Garanties</div>
+          <ul class="footer-links">
+            <li>Agrément Services à la Personne</li>
+            <li>Rigueur juridique de cabinet</li>
+            <li>Discrétion et secret professionnel</li>
+            <li>Devis 100% gratuit</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-heading">Contact</div>
+          <ul class="footer-links">
+            <li>Tél : <a href="tel:0688355622">06 88 35 56 22</a></li>
+            <li>Email : <a href="mailto:contact@flandre-exigence.fr">contact@flandre-exigence.fr</a></li>
+            <li>Déplacements en Flandre</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Flandre Exigence &bull; Dirigée par Émilie Blondel-Monborne</div>
+        <div>Écoute, Bienveillance et Confidentialité.</div>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="mobile-call-bar">
+    <div class="mobile-call-bar-inner">
+      <a href="tel:0688355622" class="mobile-call-btn">Appeler (06 88 35 56 22)</a>
+      <a href="contact.html" class="mobile-devis-btn">Devis gratuit</a>
+    </div>
+  </aside>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

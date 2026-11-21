@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accompagnement Administratif Particuliers | Flandre Exigence</title>
+  <meta name="description" content="Aide administrative pour particuliers et seniors en Flandre. Démarches retraite, impôts, ANTS, succession, deuil. 50% de crédit d'impôt Services à la personne.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+
+  <!-- Barre supérieure d'accessibilité -->
+  <aside class="top-bar" aria-label="Informations d'accès et options d'affichage">
+    <div class="container">
+      <div class="top-bar-left">
+        <span class="top-bar-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+          Secteur : Flandre Intérieure, Maritime &amp; à distance
+        </span>
+        <span class="top-bar-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Agrément Services à la personne &bull; 50% de crédit d'impôt
+        </span>
+      </div>
+
+      <div class="accessibility-tools" role="group" aria-label="Taille du texte et contraste">
+        <span class="accessibility-label">Taille texte :</span>
+        <button type="button" class="a11y-btn a11y-zoom-btn active" data-zoom="normal" title="Taille standard">A</button>
+        <button type="button" class="a11y-btn a11y-zoom-btn" data-zoom="large" title="Texte plus grand">A+</button>
+        <button type="button" class="a11y-btn a11y-zoom-btn" data-zoom="xlarge" title="Très grand texte pour senior">A++</button>
+        <button type="button" class="a11y-btn" id="toggle-contrast-btn" title="Renforcer le contraste">Contraste</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- En-tête Sticky -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="site-brand">
+        <div class="logo-badge">
+          <span class="logo-title">Flandre Exigence</span>
+          <span class="logo-tagline">Une relation de confiance</span>
+        </div>
+        <div class="brand-director">
+          <span class="brand-director-name">Émilie Blondel-Monborne</span>
+          <span class="brand-director-sub">27 ans d'expérience juridique</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Accueil</a></li>
+          <li>
+            <a href="particuliers.html" class="nav-link active">
+              Particuliers
+              <span class="nav-badge-pill">-50% Impôt</span>
+            </a>
+          </li>
+          <li><a href="professionnels.html" class="nav-link">Professionnels</a></li>
+          <li><a href="collectivites.html" class="nav-link">Communes &amp; Mairies</a></li>
+          <li><a href="qui-suis-je.html" class="nav-link">Qui suis-je</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0688355622" class="btn-phone-header">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          06 88 35 56 22
+        </a>
+        <button type="button" class="btn btn-primary btn-open-modal" data-profile="particulier">Devis gratuit</button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="Ouvrir le menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+
+    <!-- En-tête de page -->
+    <section class="hero-section" style="padding: 3rem 0;">
+      <div class="container text-center" style="max-width: 900px; margin: 0 auto;">
+        <span class="section-tag">Services aux Particuliers &amp; Familles</span>
+        <h1 style="margin-top: 0.5rem; margin-bottom: 1rem;">
+          Votre assistante administrative personnelle à domicile en Flandre
+        </h1>
+        <p class="lead">
+          Vous vous sentez dépassé(e) par la dématérialisation ? Vos proches travaillent ou sont géographiquement éloignés ? Je viens à votre rencontre avec patience et bienveillance pour sécuriser toutes vos démarches.
+        </p>
+        <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; margin-top:1.5rem;">
+          <a href="#maintien" class="btn btn-primary">Maintien à domicile &amp; Quotidien</a>
+          <a href="#deuil" class="btn btn-secondary">Démarches après un décès</a>
+          <a href="#avantage-fiscal" class="btn btn-outline">Avantage fiscal 50%</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1 : Maintien à domicile & Quotidien -->
+    <section class="page-section" id="maintien">
+      <div class="container">
+        <div class="services-grid-2">
+          <div>
+            <span class="section-tag">Sérénité au quotidien</span>
+            <h2>Accompagnement régulier &amp; Maintien de l'autonomie</h2>
+            <p class="lead">
+              « Vivre dans son environnement n'a pas de prix. Alors pourquoi s'en priver quand on peut être bien accompagné ? »
+            </p>
+            <p>
+              Cette assistance administrative est primordiale pour <strong>rompre l'isolement</strong> et <strong>anticiper la perte d'autonomie</strong>. Que vous ayez besoin d'un point régulier chaque semaine, chaque mois, ou d'un soutien temporaire lors d'une convalescence, je suis votre interlocutrice de confiance.
+            </p>
+            <div style="margin-top:2rem;">
+              <img src="assets/images/mains-entraide.jpg" alt="Mains tendues, symbole de bienveillance et d'entraide" style="border-radius:var(--radius-lg); box-shadow:var(--shadow-md);">
+            </div>
+          </div>
+
+          <!-- Liste détaillée des prestations -->
+          <div class="service-card">
+            <div class="service-card-header">
+              <div class="service-card-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+              </div>
+              <div>
+                <h3 style="font-size:1.4rem; margin:0;">Prestations au Quotidien</h3>
+                <span style="font-size:0.85rem; color:var(--color-text-muted);">À votre domicile en Flandre ou à distance</span>
+              </div>
+            </div>
+
+            <ul class="service-list-checked">
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>Déclaration d'impôts en ligne :</strong> vérification, déclaration des revenus et des déductions sans stress.</div>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>Dossiers de retraite &amp; réversion :</strong> rassemblement des justificatifs et liquidation des droits.</div>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>Démarches dématérialisées (ANTS) :</strong> carte grise, permis de conduire, renouvellement carte d'identité, passeport, paiements sécurisés.</div>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>Relations avec les organismes :</strong> CPAM, Caisses de retraite, mutuelles santé, DGFIP, hôpitaux, assurances.</div>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>Gestion du budget mensuel :</strong> pointage des factures, suivi des règlements et anticipation des échéances.</div>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>Accompagnement physique aux rendez-vous :</strong> médecin, banque, notaire, pour vous assister et prendre des notes.</div>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>Assistance invalidité temporaire :</strong> convalescence post-opératoire ou accident, pour que les papiers n'accumulent aucun retard.</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2 : Accompagnement après un décès -->
+    <section class="page-section section-alt" id="deuil">
+      <div class="container">
+        <div class="services-grid-2">
+          <div class="service-card" style="border-top: 5px solid var(--color-primary);">
+            <div class="service-card-header">
+              <div class="service-card-icon" style="background:var(--color-bg-alt); color:var(--color-primary);">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+              <div>
+                <h3 style="font-size:1.4rem; margin:0;">Démarches Post-Décès</h3>
+                <span style="font-size:0.85rem; color:var(--color-text-muted);">Un soulagement indispensable dans l'épreuve</span>
+              </div>
+            </div>
+
+            <ul class="service-list-checked">
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>Répondre rapidement aux exigences légales :</strong> déclarations et courriers aux organismes obligatoires.</div>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>Résiliation des contrats et services :</strong> énergie, téléphonie, abonnements, baux, assurances.</div>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>Sollicitation des prestations dues :</strong> demande de pension de réversion, déblocage du capital décès de la Sécurité sociale, assurances-vie.</div>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>Recherche d'aides financières et matérielles :</strong> pour le conjoint survivant ou les proches.</div>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>Pallier l'éloignement des enfants :</strong> les enfants habitent loin ou travaillent ? Je prends le relais sur place en Flandre.</div>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <span class="section-tag">Écoute &amp; Délicatesse</span>
+            <h2>Perdre un proche est une épreuve : ne restez pas seul face aux papiers</h2>
+            <p class="lead">
+              Lors de la perte d'un proche, les familles sont confrontées à des dizaines de formalités obligatoires dans des délais très stricts, alors même que le deuil exige du recueillement.
+            </p>
+            <p>
+              Forte de <strong>27 années d'expérience en cabinets d'avocats</strong>, je connais parfaitement les rouages administratifs et juridiques. Je prends en charge l'ensemble des courriers, des appels et des formulaires avec une discrétion et une humanité totales, pour vous libérer du temps et vous apporter une vraie tranquillité d'esprit.
+            </p>
+            <div style="margin-top:2rem;">
+              <a href="contact.html" class="btn btn-primary btn-lg">Demander un accompagnement deuil</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3 : Avantage fiscal 50% & Simulateur -->
+    <section class="page-section" id="avantage-fiscal">
+      <div class="container">
+        <div class="tax-benefit-block">
+          <div class="tax-benefit-grid">
+            <div class="tax-benefit-info">
+              <span class="section-tag">Aide de l'État</span>
+              <h2>Comment fonctionne votre crédit d'impôt de 50 % ?</h2>
+              <p>
+                L'assistance administrative à domicile exercée par Flandre Exigence relève des <strong>Services à la Personne (SAP)</strong>. À ce titre, vous bénéficiez de :
+              </p>
+              <ul style="padding-left:1.25rem; margin-bottom:1.5rem;">
+                <li><strong>50 % de crédit d'impôt :</strong> que vous payiez des impôts ou non, la moitié des sommes vous est remboursée par virement du Trésor Public ou déduite de votre imposition.</li>
+                <li><strong>Attestation fiscale annuelle simplifiée :</strong> fournie en début d'année, il vous suffit de reporter le montant sur votre déclaration.</li>
+                <li><strong>Factures claires et détaillées :</strong> aucun frais caché, paiement simple et sécurisé (chèque, virement).</li>
+              </ul>
+
+              <!-- Simulateur de coût -->
+              <div class="simulator-box">
+                <div class="simulator-form-row">
+                  <div class="simulator-label">
+                    <span>Nombre d'heures par mois :</span>
+                    <strong id="tax-hours-display" style="color:var(--color-primary); font-size:1.1rem;">4h / mois</strong>
+                  </div>
+                  <input type="range" class="simulator-range" id="tax-hours-slider" min="1" max="12" value="4" step="1">
+                </div>
+
+                <div class="simulator-result">
+                  <div>
+                    <div style="font-size:var(--text-xs); text-transform:uppercase; opacity:0.85;">Coût réel restant à votre charge :</div>
+                    <div class="simulator-result-val" id="tax-net-cost">76 €</div>
+                    <div style="font-size:0.8rem; opacity:0.8;">Après déduction des 50% de crédit d'impôt</div>
+                  </div>
+                  <div style="text-align:right;">
+                    <div style="font-size:0.85rem; opacity:0.9;">Total facturé : <span id="tax-total-cost">152 €</span></div>
+                    <div style="font-size:0.85rem; color:#81C784; font-weight:700;">Économie d'impôt : <span id="tax-credit-amount">- 76 €</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tax-badge-visual">
+              <img src="assets/images/badge-services-personne.png" alt="Badge officiel Services à la personne 50%">
+              <div class="tax-percentage-hero">50%</div>
+              <p style="font-weight:700; color:var(--color-primary); margin-bottom:0.5rem;">Déductible de vos impôts</p>
+              <p style="font-size:var(--text-xs); color:var(--color-text-muted);">
+                Cadre réglementaire de l'article 199 sexdecies du Code Général des Impôts.
+              </p>
+              <div style="margin-top:1.5rem; width:100%;">
+                <button type="button" class="btn btn-primary btn-open-modal" data-profile="particulier" style="width:100%;">
+                  Devis gratuit personnalisé
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-title">FLANDRE EXIGENCE</div>
+          <div class="footer-brand-tagline">Une relation de confiance</div>
+          <p class="footer-text">
+            Assistance administrative à domicile pour particuliers et seniors. Émilie Blondel-Monborne, 27 ans d'expérience juridique.
+          </p>
+          <div style="margin-top:1rem;">
+            <a href="tel:0688355622" style="color:var(--color-accent); font-weight:700; font-size:1.1rem; text-decoration:none;">
+              📞 06 88 35 56 22
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-heading">Pages Particuliers</div>
+          <ul class="footer-links">
+            <li><a href="#maintien">Maintien à domicile</a></li>
+            <li><a href="#deuil">Démarches décès &amp; deuil</a></li>
+            <li><a href="#avantage-fiscal">Crédit d'impôt 50%</a></li>
+            <li><a href="contact.html">Demande de devis</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-heading">Autres Services</div>
+          <ul class="footer-links">
+            <li><a href="professionnels.html">Artisans &amp; Indépendants</a></li>
+            <li><a href="collectivites.html">Permanences Mairies</a></li>
+            <li><a href="qui-suis-je.html">Mon histoire &amp; valeurs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-heading">Contact Direct</div>
+          <ul class="footer-links">
+            <li><strong>Émilie Blondel-Monborne</strong></li>
+            <li>Tél : <a href="tel:0688355622">06 88 35 56 22</a></li>
+            <li>Email : <a href="mailto:contact@flandre-exigence.fr">contact@flandre-exigence.fr</a></li>
+            <li>Déplacements en Flandre</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Flandre Exigence &bull; Dirigée par Émilie Blondel-Monborne</div>
+        <div>Agrément Services à la personne &bull; 50% de crédit d'impôt</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Barre mobile -->
+  <aside class="mobile-call-bar">
+    <div class="mobile-call-bar-inner">
+      <a href="tel:0688355622" class="mobile-call-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Appeler (06 88 35 56 22)
+      </a>
+      <a href="contact.html" class="mobile-devis-btn">Devis gratuit</a>
+    </div>
+  </aside>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
