@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Phone, Menu, X, FileText } from 'lucide-react';
 
-export default function Header({ currentPage = 'accueil', setCurrentPage }) {
+export default function Header({ currentPage, setCurrentPage, onOpenDevis }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navItems = [
@@ -13,17 +13,25 @@ export default function Header({ currentPage = 'accueil', setCurrentPage }) {
     { id: 'contact', label: 'Contact' },
   ];
 
+  const handleNavClick = (id) => {
+    setCurrentPage(id);
+    setMobileMenuOpen(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return (
     <header className="sticky top-0 z-50 bg-cream-100/98 backdrop-blur-md border-b border-cream-300 shadow-xs" role="banner">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20 gap-3">
           
           {/* Logo marque & Direction */}
-          <div
-            className="flex items-center gap-3 text-left shrink-0 group py-1 select-none"
-            aria-label="Flandre Exigence"
+          <button
+            type="button"
+            onClick={() => handleNavClick('accueil')}
+            className="flex items-center gap-3 text-left focus:outline-none shrink-0 group py-1"
+            aria-label="Flandre Exigence, retour à l'accueil"
           >
-            <div className="bg-gradient-to-br from-accent to-accent-hover text-primary-dark px-3 py-1.5 rounded-xl shadow-xs flex flex-col justify-center">
+            <div className="bg-gradient-to-br from-accent to-accent-hover text-primary-dark px-3 py-1.5 rounded-xl shadow-xs group-hover:shadow-md transition-all flex flex-col justify-center">
               <span className="font-extrabold text-sm sm:text-base tracking-wider uppercase font-sans leading-tight text-primary-dark whitespace-nowrap">
                 Flandre Exigence
               </span>
@@ -40,28 +48,29 @@ export default function Header({ currentPage = 'accueil', setCurrentPage }) {
                 27 ans d'expérience juridique
               </span>
             </div>
-          </div>
+          </button>
 
-          {/* Navigation Bureau : Seul Accueil est actif pour la démo */}
+          {/* Navigation Bureau : Tous les liens sont actifs */}
           <nav className="hidden lg:flex items-center gap-1 xl:gap-2 shrink-0" role="navigation" aria-label="Menu principal">
             {navItems.map((item) => {
-              const isAccueil = item.id === 'accueil';
+              const isActive = currentPage === item.id;
               return (
                 <button
                   key={item.id}
                   type="button"
-                  disabled={!isAccueil}
+                  onClick={() => handleNavClick(item.id)}
                   className={`px-3 py-2 rounded-lg text-sm xl:text-base font-semibold whitespace-nowrap transition-colors inline-flex items-center gap-1.5 focus:outline-none ${
-                    isAccueil
+                    isActive
                       ? 'bg-primary text-white shadow-xs font-bold'
-                      : 'text-slate-400 opacity-60 cursor-not-allowed hover:bg-transparent'
+                      : 'text-primary hover:text-accent-dark hover:bg-cream-200'
                   }`}
-                  aria-current={isAccueil ? 'page' : undefined}
-                  title={!isAccueil ? 'Section désactivée pour la démo' : undefined}
+                  aria-current={isActive ? 'page' : undefined}
                 >
                   <span className="whitespace-nowrap">{item.label}</span>
                   {item.badge && (
-                    <span className="text-[10px] font-black px-1.5 py-0.2 rounded-full uppercase tracking-wider whitespace-nowrap bg-slate-200 text-slate-500">
+                    <span className={`text-[10px] font-black px-1.5 py-0.2 rounded-full uppercase tracking-wider whitespace-nowrap ${
+                      isActive ? 'bg-accent text-primary-dark' : 'bg-accent/25 text-primary-dark'
+                    }`}>
                       {item.badge}
                     </span>
                   )}
@@ -81,12 +90,11 @@ export default function Header({ currentPage = 'accueil', setCurrentPage }) {
               <span className="whitespace-nowrap">06 88 35 56 22</span>
             </a>
 
-            {/* Bouton Devis désactivé pour la démo */}
+            {/* Bouton Devis actif */}
             <button
               type="button"
-              disabled
-              className="hidden sm:inline-flex items-center gap-1.5 bg-accent/50 text-primary-dark/60 font-extrabold text-xs sm:text-sm px-4 py-2 rounded-full shadow-xs cursor-not-allowed whitespace-nowrap"
-              title="Accès au devis désactivé pour la démo"
+              onClick={() => onOpenDevis()}
+              className="hidden sm:inline-flex items-center gap-1.5 bg-accent hover:bg-accent-hover text-primary-dark font-extrabold text-xs sm:text-sm px-4 py-2 rounded-full shadow-xs hover:shadow-md transition-all whitespace-nowrap"
             >
               <FileText className="w-3.5 h-3.5 shrink-0" />
               <span className="whitespace-nowrap">Devis gratuit</span>
@@ -109,36 +117,34 @@ export default function Header({ currentPage = 'accueil', setCurrentPage }) {
 
       {/* Menu mobile déroulant */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-white border-b-2 border-accent px-4 pt-3 pb-6 shadow-xl">
+        <div className="lg:hidden bg-white border-b-2 border-accent px-4 pt-3 pb-6 shadow-xl animate-in slide-in-from-top">
           <div className="mb-3 pb-2 border-b border-cream-200">
             <div className="font-bold text-sm text-primary">Émilie Blondel-Monborne</div>
             <div className="text-xs text-slate-500">27 ans d'expérience juridique &bull; Flandre</div>
           </div>
 
           <nav className="flex flex-col gap-1.5">
-            {navItems.map((item) => {
-              const isAccueil = item.id === 'accueil';
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  disabled={!isAccueil}
-                  className={`text-left px-3.5 py-2.5 rounded-xl font-bold text-sm sm:text-base flex items-center justify-between transition-colors ${
-                    isAccueil
-                      ? 'bg-primary text-white'
-                      : 'text-slate-400 opacity-60 cursor-not-allowed'
-                  }`}
-                  title={!isAccueil ? 'Section désactivée pour la démo' : undefined}
-                >
-                  <span>{item.label}</span>
-                  {item.badge && (
-                    <span className="text-xs font-black px-2 py-0.5 rounded-full bg-slate-100 text-slate-400">
-                      {item.badge}
-                    </span>
-                  )}
-                </button>
-              );
-            })}
+            {navItems.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => handleNavClick(item.id)}
+                className={`text-left px-3.5 py-2.5 rounded-xl font-bold text-sm sm:text-base flex items-center justify-between transition-colors ${
+                  currentPage === item.id
+                    ? 'bg-primary text-white'
+                    : 'text-primary hover:bg-cream-100'
+                }`}
+              >
+                <span>{item.label}</span>
+                {item.badge && (
+                  <span className={`text-xs font-black px-2 py-0.5 rounded-full ${
+                    currentPage === item.id ? 'bg-accent text-primary-dark' : 'bg-accent/25 text-primary-dark'
+                  }`}>
+                    {item.badge}
+                  </span>
+                )}
+              </button>
+            ))}
 
             <div className="pt-3 border-t border-cream-200 flex flex-col gap-2 mt-2">
               <a
@@ -150,9 +156,11 @@ export default function Header({ currentPage = 'accueil', setCurrentPage }) {
               </a>
               <button
                 type="button"
-                disabled
-                className="flex items-center justify-center gap-2 bg-accent/50 text-primary-dark/60 py-3 rounded-full font-extrabold text-sm shadow-xs cursor-not-allowed"
-                title="Accès au devis désactivé pour la démo"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  onOpenDevis();
+                }}
+                className="flex items-center justify-center gap-2 bg-accent text-primary-dark py-3 rounded-full font-extrabold text-sm shadow-sm"
               >
                 <FileText className="w-4 h-4" />
                 <span>Demander un devis gratuit</span>

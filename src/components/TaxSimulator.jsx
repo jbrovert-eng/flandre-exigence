@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Calculator, Sparkles } from 'lucide-react';
 
-export default function TaxSimulator() {
+export default function TaxSimulator({ onOpenDevis }) {
   const [hours, setHours] = useState(4);
   const hourlyRate = 38; // Taux indicatif de référence
 
@@ -147,12 +147,11 @@ export default function TaxSimulator() {
             Attestation fiscale délivrée chaque année pour votre déclaration d'impôts.
           </p>
 
-          {/* Bouton de devis désactivé pour la démo */}
+          {/* Bouton de devis actif */}
           <button
             type="button"
-            disabled
-            className="w-full inline-flex items-center justify-center gap-2 bg-accent/50 text-primary-dark/60 font-extrabold py-3 px-6 rounded-full shadow-xs cursor-not-allowed text-sm"
-            title="Accès au devis désactivé pour la démo"
+            onClick={() => onOpenDevis && onOpenDevis('particulier')}
+            className="w-full inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-hover text-primary-dark font-extrabold py-3 px-6 rounded-full shadow-md transition-transform hover:-translate-y-0.5 text-sm"
           >
             <Calculator className="w-4 h-4" />
             Demander un devis personnalisé

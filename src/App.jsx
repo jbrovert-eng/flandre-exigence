@@ -1,21 +1,50 @@
-import React from 'react';
+import React, { useState } from 'react';
 import TopBar from './components/TopBar';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import MobileCallBar from './components/MobileCallBar';
+import DevisModal from './components/DevisModal';
 
 import Home from './pages/Home';
-
-// Remarque : Les autres pages (Particuliers, Professionnels, Collectivites, QuiSuisJe, Contact, DevisModal)
-// restent conservées dans src/pages/ et src/components/ prêtes à être réactivées à tout moment après la démo.
 import Particuliers from './pages/Particuliers';
 import Professionnels from './pages/Professionnels';
 import Collectivites from './pages/Collectivites';
 import QuiSuisJe from './pages/QuiSuisJe';
 import Contact from './pages/Contact';
-import DevisModal from './components/DevisModal';
 
 export default function App() {
+  const [currentPage, setCurrentPage] = useState('accueil');
+  const [isDevisModalOpen, setIsDevisModalOpen] = useState(false);
+  const [modalProfile, setModalProfile] = useState('particulier');
+  const [contactDefaultProfile, setContactDefaultProfile] = useState('Particulier');
+
+  // Navigation avec mémorisation automatique du profil selon la page active
+  const handleNav = (page, profile) => {
+    setCurrentPage(page);
+    if (profile) {
+      setContactDefaultProfile(profile);
+    } else if (page === 'particuliers') {
+      setContactDefaultProfile('Particulier');
+    } else if (page === 'professionnels') {
+      setContactDefaultProfile('Professionnel');
+    } else if (page === 'collectivites') {
+      setContactDefaultProfile('Commune / Mairie');
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  // Ouverture de la modale avec détection automatique du profil de la page en cours
+  const openDevis = (profile) => {
+    let target = profile;
+    if (!target) {
+      if (currentPage === 'professionnels') target = 'professionnel';
+      else if (currentPage === 'collectivites') target = 'mairie';
+      else target = 'particulier';
+    }
+    setModalProfile(target);
+    setIsDevisModalOpen(true);
+  };
+
   return (
     <div className="flex flex-col min-h-screen bg-cream-100 text-primary">
       {/* Lien d'évitement clavier pour l'accessibilité */}
@@ -26,19 +55,47 @@ export default function App() {
       {/* Barre supérieure d'informations */}
       <TopBar />
 
-      {/* Header Sticky (seul l'onglet Accueil est actif pour la démo) */}
-      <Header currentPage="accueil" />
+      {/* Header Sticky avec navigation complète réactivée */}
+      <Header
+        currentPage={currentPage}
+        setCurrentPage={handleNav}
+        onOpenDevis={openDevis}
+      />
 
-      {/* Contenu principal : Présentation ciblée de la page d'accueil, du design et du comparateur */}
+      {/* Contenu de la vue active (toutes les pages réactivées) */}
       <main id="contenu-principal" className="flex-grow pb-16 sm:pb-0">
-        <Home />
+        {currentPage === 'accueil' && (
+          <Home setCurrentPage={handleNav} onOpenDevis={openDevis} />
+        )}
+        {currentPage === 'particuliers' && (
+          <Particuliers onOpenDevis={openDevis} />
+        )}
+        {currentPage === 'professionnels' && (
+          <Professionnels onOpenDevis={openDevis} />
+        )}
+        {currentPage === 'collectivites' && (
+          <Collectivites onOpenDevis={openDevis} />
+        )}
+        {currentPage === 'qui-suis-je' && (
+          <QuiSuisJe onOpenDevis={openDevis} />
+        )}
+        {currentPage === 'contact' && (
+          <Contact defaultProfile={contactDefaultProfile} />
+        )}
       </main>
 
-      {/* Pied de page sobre */}
-      <Footer />
+      {/* Pied de page avec liens fonctionnels */}
+      <Footer setCurrentPage={handleNav} />
 
       {/* Barre d'appel rapide mobile */}
-      <MobileCallBar />
+      <MobileCallBar onOpenDevis={openDevis} />
+
+      {/* Modal Devis Gratuit interactif */}
+      <DevisModal
+        isOpen={isDevisModalOpen}
+        onClose={() => setIsDevisModalOpen(false)}
+        initialProfile={modalProfile}
+      />
     </div>
   );
 }
