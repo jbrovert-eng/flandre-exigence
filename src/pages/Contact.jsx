@@ -18,6 +18,7 @@ export default function Contact({ defaultProfile = 'Particulier' }) {
   const [commune, setCommune] = useState('');
   const [message, setMessage] = useState('');
   const [submitted, setSubmitted] = useState(false);
+  const [loading, setLoading] = useState(false);
 
   // Synchronise automatiquement le profil si le visiteur arrive depuis une page spécifique
   useEffect(() => {
@@ -26,9 +27,30 @@ export default function Contact({ defaultProfile = 'Particulier' }) {
     }
   }, [defaultProfile]);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
+    setLoading(true);
+
+    try {
+      await fetch('/contact.php', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          nom,
+          tel,
+          email,
+          commune,
+          profile,
+          message,
+          source: 'Page Contact'
+        })
+      });
+    } catch (err) {
+      console.warn('Envoi formulaire contact.php :', err);
+    } finally {
+      setLoading(false);
+      setSubmitted(true);
+    }
   };
 
   return (
@@ -258,10 +280,20 @@ export default function Contact({ defaultProfile = 'Particulier' }) {
 
                 <button
                   type="submit"
-                  className="w-full inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-hover text-primary-dark font-black py-4 px-8 rounded-full shadow-lg transition-transform hover:-translate-y-0.5 text-base"
+                  disabled={loading}
+                  className="w-full inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-hover text-primary-dark font-black py-4 px-8 rounded-full shadow-lg transition-transform hover:-translate-y-0.5 text-base disabled:opacity-60 cursor-pointer"
                 >
-                  <Send className="w-5 h-5" />
-                  Envoyer ma demande de devis gratuit
+                  {loading ? (
+                    <span className="inline-flex items-center gap-2">
+                      <span className="w-5 h-5 border-2 border-primary-dark border-t-transparent rounded-full animate-spin"></span>
+                      Envoi en cours...
+                    </span>
+                  ) : (
+                    <>
+                      <Send className="w-5 h-5" />
+                      Envoyer ma demande de devis gratuit
+                    </>
+                  )}
                 </button>
 
                 <p className="text-xs text-center text-slate-500">

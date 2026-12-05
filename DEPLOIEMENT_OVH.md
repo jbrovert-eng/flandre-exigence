@@ -45,7 +45,8 @@ Cet e-mail contient :
 6. Sélectionnez **tout le contenu situé À L'INTÉRIEUR du dossier `dist`** :
    - `index.html`
    - `.htaccess`
-   - le dossier `assets/` (avec les sous-dossiers et images)
+   - `contact.php` (gère l'envoi direct des formulaires vers contact@flandre-exigence.fr)
+   - le dossier `assets/` (avec les styles, scripts et images)
 7. Glissez-déposez ces fichiers vers la fenêtre de droite dans le dossier **`www`**.
 
 ---

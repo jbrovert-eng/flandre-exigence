@@ -8,6 +8,7 @@ export default function DevisModal({ isOpen, onClose, initialProfile = 'particul
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [loading, setLoading] = useState(false);
 
   // Synchronisation dynamique dès que le profil ou l'ouverture change
   useEffect(() => {
@@ -18,13 +19,33 @@ export default function DevisModal({ isOpen, onClose, initialProfile = 'particul
 
   if (!isOpen) return null;
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setIsSubmitted(true);
-    setTimeout(() => {
-      setIsSubmitted(false);
-      onClose();
-    }, 4500);
+    setLoading(true);
+
+    try {
+      await fetch('/contact.php', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          nom,
+          tel,
+          email,
+          profile: getProfileDisplayName(),
+          message,
+          source: 'Modal Devis'
+        })
+      });
+    } catch (err) {
+      console.warn('Envoi formulaire contact.php :', err);
+    } finally {
+      setLoading(false);
+      setIsSubmitted(true);
+      setTimeout(() => {
+        setIsSubmitted(false);
+        onClose();
+      }, 5000);
+    }
   };
 
   const getProfileDisplayName = () => {
@@ -180,10 +201,20 @@ export default function DevisModal({ isOpen, onClose, initialProfile = 'particul
 
               <button
                 type="submit"
-                className="w-full inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-hover text-primary-dark font-extrabold py-3.5 px-6 rounded-full shadow-lg transition-transform hover:-translate-y-0.5"
+                disabled={loading}
+                className="w-full inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-hover text-primary-dark font-extrabold py-3.5 px-6 rounded-full shadow-lg transition-transform hover:-translate-y-0.5 disabled:opacity-60 cursor-pointer"
               >
-                <Send className="w-4 h-4" />
-                Recevoir mon devis gratuit
+                {loading ? (
+                  <span className="inline-flex items-center gap-2">
+                    <span className="w-4 h-4 border-2 border-primary-dark border-t-transparent rounded-full animate-spin"></span>
+                    Envoi en cours...
+                  </span>
+                ) : (
+                  <>
+                    <Send className="w-4 h-4" />
+                    Recevoir mon devis gratuit
+                  </>
+                )}
               </button>
 
               <p className="text-[11px] text-center text-slate-500 mt-2">
