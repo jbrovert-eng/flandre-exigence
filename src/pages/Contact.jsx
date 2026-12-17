@@ -131,6 +131,25 @@ export default function Contact({ defaultProfile = 'Particulier' }) {
                     </div>
                   </div>
                 </div>
+
+                <div className="flex items-start gap-4 pt-1">
+                  <div className="p-3 rounded-2xl bg-white/10 text-accent shrink-0">
+                    <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div className="text-xs uppercase tracking-wider text-slate-300 font-bold">Suivez-moi</div>
+                    <a
+                      href="https://www.facebook.com/profile.php?id=61570966355309"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-sm sm:text-base font-bold text-accent hover:underline mt-0.5"
+                    >
+                      <span>Retrouvez Flandre Exigence sur Facebook</span>
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
 
