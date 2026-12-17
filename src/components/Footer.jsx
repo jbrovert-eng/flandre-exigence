@@ -27,7 +27,7 @@ export default function Footer({ setCurrentPage }) {
             </p>
             <div className="inline-flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl text-xs font-semibold text-accent border border-white/15">
               <ShieldCheck className="w-4 h-4 text-accent" />
-              Agrément officiel Services à la personne
+              Déclarée officiellement Services à la Personne
             </div>
           </div>
 
@@ -83,7 +83,7 @@ export default function Footer({ setCurrentPage }) {
               </li>
               <li>
                 <button type="button" onClick={() => handleNav('particuliers')} className="hover:text-accent transition-colors text-left">
-                  Avantage fiscal 50% de crédit d'impôt
+                  Avantage fiscal 50 % de crédit d'impôt sur les prestations y ouvrant droit
                 </button>
               </li>
             </ul>
@@ -110,7 +110,7 @@ export default function Footer({ setCurrentPage }) {
               </li>
               <li className="flex items-start gap-2 text-xs text-slate-300">
                 <MapPin className="w-4 h-4 shrink-0 text-accent mt-0.5" />
-                Interventions à domicile en Flandre (Bailleul, Hazebrouck, Cassel...) &amp; à distance
+                Interventions à domicile en Flandre Intérieure &amp; à distance
               </li>
             </ul>
           </div>

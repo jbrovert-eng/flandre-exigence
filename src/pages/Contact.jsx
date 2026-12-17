@@ -127,7 +127,7 @@ export default function Contact({ defaultProfile = 'Particulier' }) {
                   <div>
                     <div className="text-xs uppercase tracking-wider text-slate-300 font-bold">Déplacements</div>
                     <div className="text-sm sm:text-base font-semibold text-slate-100">
-                      Flandre Intérieure, Flandre Maritime &amp; à distance
+                      Flandre Intérieure &amp; à distance
                     </div>
                   </div>
                 </div>

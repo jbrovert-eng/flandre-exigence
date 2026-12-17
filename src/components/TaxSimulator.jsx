@@ -3,14 +3,20 @@ import { Calculator, Sparkles } from 'lucide-react';
 
 export default function TaxSimulator({ onOpenDevis }) {
   const [hours, setHours] = useState(4);
-  const hourlyRate = 38; // Taux indicatif de référence
+  const hourlyRate = 36.3; // 33 € HT, soit 36,30 € TTC / heure
 
   const minHours = 1;
   const maxHours = 16;
 
-  const grossTotal = hours * hourlyRate;
-  const taxCredit = grossTotal * 0.5;
-  const netCost = grossTotal - taxCredit;
+  const grossTotal = Math.round(hours * hourlyRate * 100) / 100;
+  const taxCredit = Math.round(grossTotal * 0.5 * 100) / 100;
+  const netCost = Math.round((grossTotal - taxCredit) * 100) / 100;
+
+  const formatEuro = (val) =>
+    val.toLocaleString('fr-FR', {
+      minimumFractionDigits: Number.isInteger(val) ? 0 : 2,
+      maximumFractionDigits: 2,
+    });
 
   // Repères calibrés mathématiquement avec la barre
   const presets = [
@@ -41,8 +47,14 @@ export default function TaxSimulator({ onOpenDevis }) {
           </h3>
 
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-            Grâce à l'agrément préfectoral <strong>Services à la Personne</strong>, les particuliers bénéficient de <strong>50% de crédit d'impôt immédiat ou remboursé</strong> par le Trésor Public (selon l'art. 199 sexdecies du CGI).
+            <strong>FLANDRE EXIGENCE</strong> est déclarée <strong>Services à la Personne</strong> par les services de l'État. Les Particuliers bénéficient ainsi, et selon les prestations effectuées, de <strong>50 % de crédit/réduction d'impôt remboursés par le Trésor Public</strong> (art. 199 sexdecies du CGI).
           </p>
+
+          <div className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 bg-amber-50 border border-accent/40 text-primary-dark text-xs sm:text-sm font-bold px-4 py-2 rounded-xl">
+            <span>Tarif : 33 € HT, soit 36,30 € TTC / heure</span>
+            <span className="text-accent-dark">&bull;</span>
+            <span className="text-slate-700 font-semibold">Possibilité de forfait dégressif</span>
+          </div>
 
           <div className="bg-white rounded-2xl p-5 sm:p-6 border border-cream-300 shadow-xs space-y-5 mt-4">
             
@@ -135,14 +147,17 @@ export default function TaxSimulator({ onOpenDevis }) {
           </div>
 
           <div className="text-4xl sm:text-5xl font-black text-accent mb-2">
-            {netCost} € <span className="text-lg font-bold text-slate-300">/ mois</span>
+            {formatEuro(netCost)} € <span className="text-lg font-bold text-slate-300">/ mois</span>
           </div>
 
           <div className="w-full border-t border-white/15 my-3 pt-3 flex justify-between text-xs sm:text-sm text-slate-300">
-            <span>Montant facturé : <strong>{grossTotal} €</strong></span>
-            <span className="text-green-400 font-bold">Économie d'impôt : -{taxCredit} €</span>
+            <span>Montant facturé : <strong>{formatEuro(grossTotal)} €</strong></span>
+            <span className="text-green-400 font-bold">Économie d'impôt : -{formatEuro(taxCredit)} €</span>
           </div>
 
+          <p className="text-[11px] text-slate-300 font-medium mb-1">
+            Base 33 € HT (36,30 € TTC / h) &bull; Possibilité de forfait dégressif.
+          </p>
           <p className="text-[11px] text-slate-400 mb-4">
             Attestation fiscale délivrée chaque année pour votre déclaration d'impôts.
           </p>

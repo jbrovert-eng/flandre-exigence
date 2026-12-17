@@ -173,7 +173,7 @@ export default function Collectivites({ onOpenDevis }) {
           <div className="mt-12 text-center bg-white rounded-2xl p-6 sm:p-8 border border-sage-border max-w-2xl mx-auto shadow-xs">
             <h4 className="font-bold text-lg text-primary mb-2">Maires &amp; Directeurs Généraux des Services</h4>
             <p className="text-xs sm:text-sm text-slate-600 mb-4 leading-relaxed">
-              Testez une permanence pilote sur une période d'essai (ex: 3 mois) pour mesurer l'intérêt et la satisfaction de vos administrés.
+              Testez une permanence pilote sur une période d'essai (ex: 2 mois) pour mesurer l'intérêt et la satisfaction de vos administrés.
             </p>
             <button
               onClick={() => onOpenDevis('mairie')}

@@ -7,11 +7,11 @@ export default function FaqAccordion() {
   const faqs = [
     {
       q: "Comment fonctionne concrètement le crédit d'impôt de 50 % ?",
-      a: "En tant que particulier, vous bénéficiez d'une réduction ou d'un crédit d'impôt de 50 % sur l'ensemble de mes prestations à domicile grâce au statut agréé Services à la Personne. Si vous payez 100 €, 50 € sont déduits de votre impôt ou remboursés par virement bancaire du Trésor Public si vous n'êtes pas imposable. Une attestation fiscale annuelle simplifiée vous est fournie en début d'année."
+      a: "En tant que particulier, vous bénéficiez d'une réduction ou d'un crédit d'impôt de 50 % sur l'ensemble de mes prestations à domicile y ouvrant droit grâce au statut « Déclaré Services à la Personne ». Si vous payez 100 €, 50 € sont déduits de votre impôt ou remboursés par virement bancaire du Trésor Public si vous n'êtes pas imposable. Une attestation fiscale annuelle simplifiée vous est fournie en début d'année."
     },
     {
       q: "Vous déplacez-vous à domicile en Flandre ou travaillez-vous à distance ?",
-      a: "Les deux formules sont possibles selon vos préférences ! Je me déplace volontiers à votre domicile sur toute la Flandre Intérieure (Bailleul, Hazebrouck, Cassel, Steenvoorde...) et la Flandre Maritime (Dunkerque, Bergues, Wormhout...). Pour les professionnels ou les démarches en ligne urgentes, nous pouvons également travailler à distance en toute sécurité."
+      a: "Les deux formules sont possibles selon vos préférences ! Je me déplace volontiers à votre domicile sur toute la Flandre Intérieure (Steenbecque, Blaringhem…). Pour les professionnels ou les démarches en ligne urgentes, nous pouvons également travailler à distance en toute sécurité."
     },
     {
       q: "Y a-t-il un engagement de durée ou un forfait obligatoire ?",

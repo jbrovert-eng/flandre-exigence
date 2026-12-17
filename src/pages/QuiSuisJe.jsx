@@ -40,10 +40,6 @@ export default function QuiSuisJe({ onOpenDevis }) {
                   className="w-full h-full object-cover object-top"
                 />
               </div>
-              <div className="absolute -bottom-4 -right-4 bg-accent text-primary-dark font-black p-4 rounded-2xl shadow-xl text-center leading-tight">
-                <span className="text-2xl sm:text-3xl block">27 ans</span>
-                <span className="text-xs uppercase font-bold tracking-wider">de rigueur juridique</span>
-              </div>
             </div>
           </div>
 
@@ -58,10 +54,10 @@ export default function QuiSuisJe({ onOpenDevis }) {
               « Tout simplement, parce que j'ai à cœur de vous offrir une prestation de qualité. »
             </p>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-              Mon parcours en cabinets d'avocats m'a enseigné le sens aigu du détail, la maîtrise absolue de la syntaxe juridique, la vigilance face aux délais et la stricte confidentialité.
+              Mon parcours en cabinets d'avocats m'a enseigné le sens aigu du détail, la rigueur, la maîtrise absolue de la syntaxe juridique, la vigilance face aux délais et la stricte confidentialité.
             </p>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-              En fondant <strong>Flandre Exigence</strong>, j'ai voulu mettre cette même excellence au service des réalités de notre région : simplifier les démarches des seniors à domicile, décharger les artisans de leurs formalités nocturnes, et aider nos mairies à maintenir le lien de proximité.
+              En fondant <strong>Flandre Exigence</strong>, j'ai voulu mettre cette même excellence au service des réalités de notre région : simplifier les démarches du particulier, favoriser le maintien à domicile de nos séniors, décharger les artisans de leurs formalités nocturnes, et aider nos mairies à maintenir le lien de proximité.
             </p>
           </div>
 
@@ -89,7 +85,7 @@ export default function QuiSuisJe({ onOpenDevis }) {
                 LE PARTICULIER
               </h3>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                Qui rencontre des difficultés dans ses démarches administratives au quotidien, se sent perdu, dépassé, ou manque tout simplement de temps. Celui qui souhaite être accompagné afin d'être rassuré et de rompre l'isolement.
+                Qui rencontre des difficultés dans ses démarches administratives au quotidien, se sent perdu, dépassé, ou manque tout simplement de temps. Celui qui souhaite être accompagné afin d'être rassuré. Celui qui n'a pas le temps matériel suffisant à offrir à un parent et souhaite être épaulé dans la gestion de celui-ci au quotidien.
               </p>
             </div>
 
@@ -137,8 +133,15 @@ export default function QuiSuisJe({ onOpenDevis }) {
           </div>
           <h3 className="text-2xl font-black text-primary">Zone d'intervention</h3>
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-            Je me déplace directement à votre domicile ou dans vos locaux sur toute la <strong>Flandre Intérieure et Maritime</strong> : Bailleul, Hazebrouck, Steenvoorde, Cassel, Méteren, Caëstre, Wormhout, Bergues, Dunkerque et communes environnantes.
+            Je me déplace directement à votre domicile ou dans vos locaux sur toute la <strong>Flandre Intérieure</strong>.
           </p>
+          <div className="py-2">
+            <img
+              src="/assets/images/carte-flandre-interieure.jpg"
+              alt="Carte des communes de Flandre Intérieure couvertes par Flandre Exigence"
+              className="w-full max-w-2xl mx-auto rounded-2xl border border-cream-200 shadow-xs"
+            />
+          </div>
           <p className="text-xs text-slate-500">
             Accompagnement à distance également disponible pour vos téléprocédures et secrétariat partout en France.
           </p>

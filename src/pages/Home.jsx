@@ -36,7 +36,7 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
               
               <div className="inline-flex items-center gap-2 bg-white px-4 py-1.5 rounded-full border border-cream-300 shadow-xs text-xs sm:text-sm font-bold text-primary">
                 <span className="w-2.5 h-2.5 bg-accent rounded-full animate-ping" />
-                <span>Proximité &bull; Rigueur juridique &bull; Écoute bienveillante</span>
+                <span>Proximité &bull; Rigueur &bull; Écoute bienveillante</span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-primary tracking-tight leading-[1.15]">
@@ -180,7 +180,7 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
               <div>
                 <h4 className="font-bold text-base text-primary">Crédit d'impôt 50 %</h4>
                 <p className="text-xs text-slate-500 mt-0.5 leading-snug">
-                  Agrément officiel Services à la personne pour les particuliers.
+                  Déclaration officielle Services à la personne pour les particuliers.
                 </p>
               </div>
             </div>
@@ -217,7 +217,7 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
               Vous êtes un Particulier
             </h3>
             <p className="text-sm text-slate-500 mb-6 min-h-[48px]">
-              Seniors, familles, personnes actives ou convalescentes ayant besoin d'aide avec leurs démarches et papiers.
+              Séniors, familles, personnes actives, convalescentes, ayant besoin d'aide dans les démarches du quotidien.
             </p>
             <ul className="space-y-3 text-sm text-slate-700 mb-8 flex-grow">
               <li className="flex items-start gap-2">
@@ -226,15 +226,23 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
-                <span>Impôts, dossiers retraite &amp; démarches ANTS</span>
+                <span>Accompagnement aux rendez-vous</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
-                <span>Accompagnement après le décès d'un proche</span>
+                <span>Impôts, dossiers retraite, démarches ANTS, dossier d'aides financières ANAH, carte d'identité, passeport, dossier MDPH, déclaration URSSAF chèques CESU, suivi de factures et paiements, etc…</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
-                <span>50% déductible ou remboursé par l'État</span>
+                <span>Accompagnement après le décès d'un proche (pension de réversion)</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+                <span>Livraison de courses, médicaments, etc…</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+                <span>Accompagnement / conduite personnes présentant une invalidité temporaire</span>
               </li>
             </ul>
             <button
@@ -265,6 +273,10 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
                 <span>Facturation, devis &amp; relances clients</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
+                <span>Accroissement temporaire d'activité</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />
@@ -353,10 +365,6 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
                     className="w-full h-full object-cover object-top"
                   />
                 </div>
-                <div className="absolute -bottom-4 -right-4 bg-accent text-primary-dark font-black p-4 rounded-2xl shadow-xl text-center leading-tight">
-                  <span className="text-2xl sm:text-3xl block">27 ans</span>
-                  <span className="text-xs uppercase font-bold tracking-wider">de pratique juridique</span>
-                </div>
               </div>
             </div>
 
@@ -368,10 +376,10 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
                 Bonjour, je suis Émilie Blondel-Monborne
               </h2>
               <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
-                Après avoir exercé pendant <strong>27 années au sein de divers cabinets d'avocats</strong>, j'ai souhaité mettre directement mes compétences juridiques et mes qualités humaines au service des habitants et entrepreneurs de Flandre.
+                Après avoir exercé pendant <strong>27 années au sein de divers cabinets d'avocats</strong>, j'ai souhaité mettre directement mes compétences et mes qualités humaines au service des habitants et entrepreneurs de Flandre.
               </p>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                Pourquoi le nom <strong>« Flandre Exigence »</strong> ? Tout simplement parce que j'ai à cœur de vous offrir une prestation de haute qualité : une rigueur sans faille dans le traitement des dossiers, associée à une écoute bienveillante et chaleureuse.
+                Pourquoi le nom <strong>« Flandre Exigence »</strong> ? Tout simplement parce que j'ai à cœur de vous offrir une prestation de qualité : une rigueur sans faille dans le traitement des dossiers, associée à une écoute bienveillante et chaleureuse.
               </p>
 
               <div className="flex flex-wrap gap-3 pt-2">
@@ -385,7 +393,7 @@ export default function Home({ setCurrentPage, onOpenDevis }) {
                 </span>
                 <span className="inline-flex items-center gap-1.5 bg-white border border-cream-300 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold text-primary shadow-xs">
                   <ShieldCheck className="w-4 h-4 text-accent-dark" />
-                  Sécurité juridique
+                  Professionnalisme rassurant
                 </span>
               </div>
 

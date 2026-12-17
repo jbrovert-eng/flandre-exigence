@@ -63,7 +63,7 @@ export default function Particuliers({ onOpenDevis }) {
               « Vivre dans son environnement n'a pas de prix. Alors pourquoi s'en priver quand on peut être bien accompagné ? »
             </p>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-              Vos proches sont géographiquement éloignés ? Ou tout simplement, ils travaillent et vous ne souhaitez pas les déranger ?
+              Vos proches sont géographiquement éloignés ? Ils travaillent, ne peuvent poser congé, ou tout simplement, vous ne souhaitez pas les déranger.
             </p>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Une personne de confiance passe chaque semaine ou chaque mois pour faire le point sur vos papiers, anticiper les échéances et, au besoin, vous accompagner lors de vos rendez-vous. <strong>C'est rassurant, et cela permet de rompre l'isolement.</strong>
@@ -88,7 +88,7 @@ export default function Particuliers({ onOpenDevis }) {
             <ul className="space-y-3.5 text-sm sm:text-base text-slate-700">
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0 mt-0.5" />
-                <div><strong>Déclaration d'impôts en ligne :</strong> vérification des cases, déclarations de revenus, réductions et déductions.</div>
+                <div><strong>Aide à la déclaration d'impôts :</strong> vérification des cases, calcul frais réels, réduction/déduction.</div>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0 mt-0.5" />
@@ -108,7 +108,7 @@ export default function Particuliers({ onOpenDevis }) {
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0 mt-0.5" />
-                <div><strong>Accompagnement physique aux rendez-vous :</strong> médecin, banque, notaire pour vous épauler et prendre des notes.</div>
+                <div><strong>Accompagnement physique aux rendez-vous :</strong> Médecin, banque, assurances, opérateur téléphonie.</div>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0 mt-0.5" />
@@ -147,7 +147,7 @@ export default function Particuliers({ onOpenDevis }) {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0 mt-0.5" />
-                  <div><strong>Demandes de prestations &amp; pensions :</strong> liquidation de la pension de réversion, déblocage du capital décès de la CPAM.</div>
+                  <div><strong>Demande de prestations &amp; pensions :</strong> montage dossier de pension de réversion (régime de base et complémentaire), demande éventuel capital décès.</div>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0 mt-0.5" />

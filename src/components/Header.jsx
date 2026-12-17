@@ -35,7 +35,7 @@ export default function Header({ currentPage, setCurrentPage, onOpenDevis }) {
               <span className="font-extrabold text-sm sm:text-base tracking-wider uppercase font-sans leading-tight text-primary-dark whitespace-nowrap">
                 Flandre Exigence
               </span>
-              <span className="font-handwriting text-xs font-bold text-amber-950 italic leading-none mt-0.5 whitespace-nowrap">
+              <span className="font-handwriting text-sm sm:text-base font-bold text-amber-950 italic leading-none mt-0.5 whitespace-nowrap">
                 Une relation de confiance
               </span>
             </div>

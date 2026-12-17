@@ -8,7 +8,7 @@ export default function TopBar() {
         <div className="flex flex-wrap items-center gap-4 sm:gap-6">
           <span className="inline-flex items-center gap-1.5 text-slate-300">
             <MapPin className="w-3.5 h-3.5 text-accent shrink-0" aria-hidden="true" />
-            <span>Flandre Intérieure, Maritime &amp; à distance</span>
+            <span>Flandre Intérieure &amp; à distance</span>
           </span>
           <span className="hidden md:inline-flex items-center gap-1.5 text-slate-300">
             <Clock className="w-3.5 h-3.5 text-accent shrink-0" aria-hidden="true" />
@@ -19,7 +19,7 @@ export default function TopBar() {
         <div className="flex items-center gap-4 text-xs font-semibold">
           <span className="inline-flex items-center gap-1 text-accent">
             <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
-            <span>Agrément Services à la personne &bull; 50% crédit d'impôt</span>
+            <span>Déclaré Services à la personne &bull; 50% crédit d'impôt</span>
           </span>
           <a
             href="tel:0688355622"
