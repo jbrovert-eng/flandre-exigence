@@ -86,6 +86,11 @@ export default function Footer({ setCurrentPage }) {
                   Avantage fiscal 50 % de crédit d'impôt sur les prestations y ouvrant droit
                 </button>
               </li>
+              <li>
+                <button type="button" onClick={() => handleNav('mentions-legales')} className="hover:text-accent transition-colors text-left">
+                  Mentions légales &amp; Confidentialité
+                </button>
+              </li>
             </ul>
           </div>
 
@@ -133,8 +138,15 @@ export default function Footer({ setCurrentPage }) {
 
         {/* Bas de page */}
         <div className="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
-          <div>
-            &copy; 2026 Flandre Exigence &bull; Dirigée par Émilie Blondel-Monborne &bull; Tous droits réservés.
+          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-2 gap-y-1">
+            <span>&copy; 2026 Flandre Exigence &bull; Dirigée par Émilie Blondel-Monborne &bull; Tous droits réservés &bull;</span>
+            <button
+              type="button"
+              onClick={() => handleNav('mentions-legales')}
+              className="text-slate-300 hover:text-accent underline font-semibold transition-colors"
+            >
+              Mentions légales
+            </button>
           </div>
           <div className="flex items-center gap-2">
             <HeartHandshake className="w-4 h-4 text-accent" />

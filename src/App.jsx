@@ -11,6 +11,7 @@ import Professionnels from './pages/Professionnels';
 import Collectivites from './pages/Collectivites';
 import QuiSuisJe from './pages/QuiSuisJe';
 import Contact from './pages/Contact';
+import MentionsLegales from './pages/MentionsLegales';
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState('accueil');
@@ -81,6 +82,9 @@ export default function App() {
         )}
         {currentPage === 'contact' && (
           <Contact defaultProfile={contactDefaultProfile} />
+        )}
+        {currentPage === 'mentions-legales' && (
+          <MentionsLegales setCurrentPage={handleNav} />
         )}
       </main>
 
